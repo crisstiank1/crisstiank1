@@ -44,8 +44,8 @@
 </div>
 
 <p align="center">
-  <img 
-    src="https://streak-stats.demolab.com?user=PabloMartinez29&theme=tokyonight&hide_border=true"
+  <img
+    src="https://streak-stats.demolab.com?user=crisstiank1&theme=tokyonight&hide_border=true"
     alt="GitHub Streak"
   />
 </p>
