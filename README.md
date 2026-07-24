@@ -12,7 +12,7 @@
 </div>
 
 <p align="center">
-  Tecnólogo en Análisis y Desarrollo de Software en el SENA, con enfoque en desarrollo backend.<br>
+  Estudiante en Análisis y Desarrollo de Software, con enfoque en desarrollo backend.<br>
   Me caracterizo por mi aprendizaje rápido, adaptabilidad y compromiso con la mejora continua.<br>
   Busco oportunidades para seguir fortaleciendo mis habilidades y aportar valor en equipos de desarrollo de software.
 </p>
