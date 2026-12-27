@@ -1,80 +1,36 @@
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<div align="center">
-  <h1 style="display: inline-block; border-bottom: 2px solid #4f46e5; padding-bottom: 6px; width: 100%;">Hola 👋, soy Criss</h1>
-</div>
-
-
-
-<div align="center">
-  <h2 style="display: inline-block; border-bottom: 2px solid #4f46e5; padding-bottom: 6px; width: 100%;">Sobre mí</h2>
-</div>
+<h1 align="center">Hola 👋, soy Cristian Rueda</h1>
+<p align="center">Desarrollador Full Stack · Backend y nube</p>
 
 <p align="center">
-  Estudiante en Análisis y Desarrollo de Software, con enfoque en desarrollo backend.<br>
-  Me caracterizo por mi aprendizaje rápido, adaptabilidad y compromiso con la mejora continua.<br>
-  Busco oportunidades para seguir fortaleciendo mis habilidades y aportar valor en equipos de desarrollo de software.
+  <a href="https://crisstiank1.vercel.app"><img alt="Portafolio" src="https://img.shields.io/badge/Portafolio-7126bd?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/cristianruedav/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+  <a href="mailto:cristianruedav07@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Correo-94265b?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<div align="center">
-  <h2 style="display: inline-block; border-bottom: 2px solid #4f46e5; padding-bottom: 6px; width: 100%;">Tecnologías que conozco👨🏻‍💻</h2>
-</div>
+## Sobre mí
+
+Soy desarrollador de software con experiencia laboral y en proyectos personales. Disfruto diseñar la lógica que hay detrás de una aplicación y llevarla hasta una interfaz que resulte fácil de usar. Actualmente profundizo en arquitectura de soluciones, servicios en la nube y DevOps.
+
+## Proyectos destacados
+
+- **[FinTrack](https://fintrack.win)** · Desarrollé esta aplicación de finanzas personales para planificar el mes, comparar presupuestos con gastos reales y revisar movimientos antes de registrarlos. [Ver código](https://github.com/crisstiank1/FinTrack)
+- **[DocuCloud](https://github.com/crisstiank1/DocuCloud-app)** · Lideré un equipo y diseñé la arquitectura del backend de una aplicación para organizar y compartir documentos. También trabajé en la interfaz y en el servicio de clasificación automática con Python.
+
+## Tecnologías y herramientas
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,kotlin,html,css,js,vue,bootstrap,tailwind,postman,figma,git,github,mysql,postgres,vscode,aws,docker,unity,ubuntu&perline=10" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,kotlin,python,fastapi,html,css,js,ts,vue,react,bootstrap,tailwind,mysql,postgres,supabase,aws,docker,ubuntu,git,github,githubactions,postman,figma,vscode,unity&perline=7" alt="Java, Spring Boot, C#, .NET, Kotlin, Python, FastAPI, HTML, CSS, JavaScript, TypeScript, Vue, React, Bootstrap, Tailwind CSS, MySQL, PostgreSQL, Supabase, AWS, Docker, Ubuntu, Git, GitHub, GitHub Actions, Postman, Figma, VS Code y Unity" />
 </p>
 
-<div align="center">
-  <h2 style="display: inline-block; border-bottom: 2px solid #4f46e5; padding-bottom: 6px; width: 100%;">Mis estadísticas</h2>
-</div>
-
-<br/>
+## Actividad en GitHub
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=crisstiank1&theme=tokyonight" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=crisstiank1&theme=tokyonight" />
-</p>
-
-
-<div align="center">
-  <h1 style="display: inline-block; border-bottom: 2px solid #4f46e5; padding-bottom: 6px; width: 100%;">Racha de contribuciones</h1>
-</div>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=crisstiank1&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
-
-
-<div align="center">
-  <h2 style="display: inline-block; border-bottom: 2px solid #4f46e5; padding-bottom: 6px; width: 100%;">Conéctate conmigo🤝</h2>
-</div>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/cristianruedav/" target="_blank">
-    <img align="center" src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="linkedin" height="40" />
-  </a>
-  <a href="https://wa.me/573246609126" target="_blank">
-    <img align="center" src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white&style=for-the-badge" alt="whatsapp" height="40" />
-  </a>
-  <a href="mailto:cristianruedav07@gmail.com" target="_blank">
-    <img align="center" src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="email" height="40" />
-  </a>
+  <a href="https://github.com/crisstiank1?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=crisstiank1&theme=tokyonight" alt="Estadísticas de GitHub de Cristian Rueda" width="48%" /></a>
+  <a href="https://github.com/crisstiank1?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=crisstiank1&theme=tokyonight" alt="Lenguajes más frecuentes en mis repositorios" width="48%" /></a>
 </p>
 
 <p align="center">
-  Discord: <strong>crissrv1</strong>
+  <img src="https://streak-stats.demolab.com/?user=crisstiank1&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones en GitHub" />
 </p>
 
-<div align="center">
-  
-[![](https://visitcount.itsvg.in/api?id=crisstiank1&icon=3&color=6)](https://visitcount.itsvg.in)
-  
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<p align="center"><a href="https://crisstiank1.vercel.app">Portafolio</a> · <a href="https://www.linkedin.com/in/cristianruedav/">LinkedIn</a> · <a href="mailto:cristianruedav07@gmail.com">Correo</a> · Discord: <strong>crissrv1</strong></p>
