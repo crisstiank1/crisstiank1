@@ -1,20 +1,8 @@
 <h1 align="center">Hola 👋, soy Cristian Rueda</h1>
-<p align="center">Desarrollador Full Stack · Backend y nube</p>
-
-<p align="center">
-  <a href="https://crisstiank1.vercel.app"><img alt="Portafolio" src="https://img.shields.io/badge/Portafolio-7126bd?style=for-the-badge" /></a>
-  <a href="https://www.linkedin.com/in/cristianruedav/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
-  <a href="mailto:cristianruedav07@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Correo-94265b?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
 
 ## Sobre mí
 
-Soy desarrollador de software con experiencia laboral y en proyectos personales. Disfruto diseñar la lógica que hay detrás de una aplicación y llevarla hasta una interfaz que resulte fácil de usar. Actualmente profundizo en arquitectura de soluciones, servicios en la nube y DevOps.
-
-## Proyectos destacados
-
-- **[FinTrack](https://fintrack.win)** · Desarrollé esta aplicación de finanzas personales para planificar el mes, comparar presupuestos con gastos reales y revisar movimientos antes de registrarlos. [Ver código](https://github.com/crisstiank1/FinTrack)
-- **[DocuCloud](https://github.com/crisstiank1/DocuCloud-app)** · Lideré un equipo y diseñé la arquitectura del backend de una aplicación para organizar y compartir documentos. También trabajé en la interfaz y en el servicio de clasificación automática con Python.
+Soy desarrollador Full Stack con experiencia en equipos de desarrollo y proyectos personales. Disfruto trabajar en el backend, desde el diseño de los datos hasta la creación de las API que conectan con la interfaz. Actualmente profundizo en arquitectura de soluciones en la nube y DevOps.
 
 ## Tecnologías y herramientas
 
@@ -33,4 +21,8 @@ Soy desarrollador de software con experiencia laboral y en proyectos personales.
   <img src="https://streak-stats.demolab.com/?user=crisstiank1&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones en GitHub" />
 </p>
 
-<p align="center"><a href="https://crisstiank1.vercel.app">Portafolio</a> · <a href="https://www.linkedin.com/in/cristianruedav/">LinkedIn</a> · <a href="mailto:cristianruedav07@gmail.com">Correo</a> · Discord: <strong>crissrv1</strong></p>
+<p align="center">
+  <a href="https://crisstiank1.vercel.app"><img alt="Portafolio" src="https://img.shields.io/badge/Portafolio-7126bd?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/cristianruedav/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+  <a href="mailto:cristianruedav07@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Correo-94265b?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
